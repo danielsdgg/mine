@@ -14,12 +14,12 @@ export default function Header() {
         <a href="#" className="flex items-center gap-3 font-semibold tracking-tight">
           <Image
             src="/daniel.jpg"
-            alt="Daniel Muiruri"
+            alt="Daniel Gathigi Muiruri"
             width={36}
             height={36}
             className="h-9 w-9 rounded-full border border-border object-cover"
           />
-          <span className="hidden sm:inline">Daniel Muiruri</span>
+          <span className="hidden sm:inline">Daniel Gathigi Muiruri</span>
         </a>
         <nav className="flex gap-4 text-sm text-muted sm:gap-6">
           {links.map((l) => (

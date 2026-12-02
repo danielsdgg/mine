@@ -8,7 +8,7 @@ import Contact from "@/components/Contact";
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
-  name: "Daniel Muiruri",
+  name: "Daniel Gathigi Muiruri",
   jobTitle: "Full-Stack Developer",
   url: "https://danielmuiruri.vercel.app",
   address: {
@@ -43,7 +43,7 @@ export default function Home() {
         <Contact />
       </main>
       <footer className="border-t border-border py-8 text-center text-sm text-muted">
-        Daniel Muiruri · Full-Stack Developer · Nairobi, Kenya
+        Daniel Gathigi Muiruri · Full-Stack Developer · Nairobi, Kenya
       </footer>
     </>
   );

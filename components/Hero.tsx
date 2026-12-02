@@ -7,7 +7,7 @@ export default function Hero() {
         <p className="text-muted">Hello, I&apos;m</p>
 
         <h1 className="mt-2 text-4xl font-bold tracking-tight sm:text-6xl">
-          Daniel Muiruri
+          Daniel Gathigi Muiruri
         </h1>
 
         <p className="mt-3 text-2xl font-semibold text-accent sm:text-3xl">

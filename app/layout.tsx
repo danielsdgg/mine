@@ -9,7 +9,7 @@ const description =
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://danielmuiruri.vercel.app"),
-  title: "Daniel Muiruri | Full-Stack Developer",
+  title: "Daniel Gathigi Muiruri | Full-Stack Developer",
   description,
   verification: {
     google: "VRTJdWsdoopv_exGFYjYkOF-vdVduo27O8AEJUVl-Vo",
@@ -22,15 +22,15 @@ export const metadata: Metadata = {
     apple: "/daniel.jpg",
   },
   openGraph: {
-    title: "Daniel Muiruri | Full-Stack Developer",
+    title: "Daniel Gathigi Muiruri | Full-Stack Developer",
     description,
     url: "https://danielmuiruri.vercel.app",
-    siteName: "Daniel Muiruri",
+    siteName: "Daniel Gathigi Muiruri",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Daniel Muiruri | Full-Stack Developer",
+    title: "Daniel Gathigi Muiruri | Full-Stack Developer",
     description,
   },
 };
